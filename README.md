@@ -1,8 +1,8 @@
 # Your Cat's One-Line Review of Your Life Choices
 
-![competition](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70.svg)
-![rank](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/adzinsyariif/cat-oneliner-1209/rank.svg)
-![reward](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/adzinsyariif/cat-oneliner-1209/reward.svg)
+[![make.fun · u-azazex-your-cat-s-one-line-review-of-your-life-101bca70](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![rank](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/adzinsyariif/cat-oneliner-1209/rank.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![reward](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/adzinsyariif/cat-oneliner-1209/reward.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
 
 An entry for the make.fun bounty "Your Cat's One-Line Review of Your Life
 Choices". The program writes a single line — the review a cat would write
